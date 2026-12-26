@@ -1,4 +1,4 @@
-# HealthCalcPro
+# Health Calculator Pro
 
 [Open HealthCalcPro](https://healthcalcpro.netlify.app/) · [Browse all 58 calculators](https://healthcalcpro.netlify.app/tools/) · [Health guides](https://healthcalcpro.netlify.app/blog/)
 
