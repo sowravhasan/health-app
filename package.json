@@ -1,0 +1,14 @@
+{
+  "name": "healthcalcpro",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "node scripts/seo.mjs && next build --webpack",
+    "test": "node scripts/test.mjs && node scripts/accuracy.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
